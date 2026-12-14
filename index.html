@@ -1233,7 +1233,7 @@
     if(attempt < delays.length - 1){
       setTimeout(function(){ checkEditability(attempt + 1); }, delays[attempt + 1] - delays[attempt]);
       return;
-    }
+   
     // Exhausted retries: genuinely no Claude runtime here (e.g. a standalone hosted copy).
     showEditUI = false;
     localOnly = true;
